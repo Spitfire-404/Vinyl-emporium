@@ -1,0 +1,67 @@
+
+<html lang="en">
+    <!-- Ugnius Saltenis (8432593) -->
+
+    <head>
+	<meta charset="UTF-8">
+ <link rel="icon" href="vinylImages/vinylIcon.png">
+
+
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="theme.css">
+
+    <script src="header_I.js" type="module" defer></script>
+    <script src="footer_I.js" type="module" defer></script>
+    <script src="title_I.js" type="module" defer></script>
+    <script src="cartManager.js" defer></script>
+
+
+    <style defer>
+        img {
+            width: 140px !important;
+        }
+        td p{
+            font-size: 40pt !important;
+            justify-self: center !important;
+            margin-top: 50px !important;
+            margin-bottom: 20px !important;
+        }
+        td{
+            padding: 0px !important;
+        }
+    </style>
+
+    <script src="cartGen.js" defer></script>
+
+	<title>Cart</title>
+    </head>
+    <body>
+        <p id="titleHere" class="replace" >if your seeing this then the dependancy failed to load, are you running on a server?<p/>
+        <p id="headerHere" class="replace" >if your seeing this then the dependancy failed to load, are you running on a server?<p/>
+
+        <div class="paths" style="display: none">*pathsHere*</div>
+        <div class="content">
+            <table class="cartTable">
+                <tbody>
+
+                    <tr>
+                        <th colspan="2">
+                            Cart Overview
+                        </th>
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="text-align: center;    ;
+">
+                            <a onclick="removeAllFromCart(); update()" class="Nav"  style=" background: linear-gradient(180deg, rgba(255, 100, 155, 0.7) 1%, rgba(0, 0, 0, 0.1) 70%, rgba(30, 26, 0, 0.1) 100%)">Clear All</a >
+                        </td>
+                    </tr>
+
+
+
+                </tbody>
+            </table>
+        </div>
+        <p id="footerHere" class="replace" >if your seeing this then the dependancy failed to load, are you running on a server?<p/>
+    </body>
+</html>
